@@ -130,7 +130,7 @@ The compiler doesn't replace domain knowledge or careful design. It makes the st
 
 ## Status
 
-Ruuk is in active development. The language design is stable. The compiler is pre-alpha and not yet public.
+Ruuk is in active development. The language design is stable. The compiler is alpha.
 
 I write about the design decisions behind Ruuk and the broader case for language-level correctness in enterprise software:
 
